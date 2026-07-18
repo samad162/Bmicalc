@@ -1,16 +1,22 @@
-# project_name
+# Tiny-to-Tech Academy
 
-A new Flutter project.
+A Next.js learning platform that teaches Python, Java, OOP, and DSA by moving from toddler-simple visual analogies to logic blocks and then real syntax.
 
-## Getting Started
+## Routes
 
-This project is a starting point for a Flutter application.
+- `/dashboard` — gamified module map with XP and locked/unlocked lessons.
+- `/lesson/[id]` — interactive lesson layout; the first implemented lesson is `/lesson/bubble-sort`.
+- `/project-sandbox` — Monaco-ready code sandbox surface with a safe mocked runner for the initial milestone.
 
-A few resources to get you started if this is your first Flutter project:
+## Data Model
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The initial PostgreSQL schema lives in `lib/db/schema.sql` and includes users, lessons, and user lesson progress.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+> Note: this environment blocked npm package downloads from the registry, so dependencies may need to be installed in a permitted network environment.
